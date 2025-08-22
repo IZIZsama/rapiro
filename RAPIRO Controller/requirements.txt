@@ -1,0 +1,3 @@
+pyserial
+pyyaml        # 設定ファイルを YAML にする場合
+pyserial

@@ -1,0 +1,63 @@
+# ---- OS / エディタ ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
+.history/
+*.code-workspace
+
+# ---- Node (使っていなくても念のため) ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+
+# ---- Java / Gradle (使っていれば) ----
+*.class
+target/
+build/
+.gradle/
+*.log
+
+# ---- Python (使っていれば) ----
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# ---- Arduino / PlatformIO ----
+# Arduino IDEのビルド成果物
+*.hex
+*.elf
+*.eep
+*.bin
+*.lst
+*.map
+*.d
+*.o
+
+# PlatformIO
+.pio/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+platformio.ini.save
+
+# ライブラリのビルドキャッシュ
+lib/*.a
+lib/*.o
+
+# ---- その他 ----
+dist/
+out/
+coverage/
+.env
+.env.*
+*.tmp
+*.swp
+*.swo
